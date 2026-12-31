@@ -1,0 +1,34 @@
+{
+ "facts": {
+  "train": 1034,
+  "test": 128,
+  "classes": 3,
+  "ms": 27.26505883038044,
+  "mb": 16.035559,
+  "accuracy": 97.65625,
+  "f1": 97.65617875057,
+  "base_accuracy": 75.78125,
+  "base_f1": 75.79301161866718
+ },
+ "labels": [
+  "angular_leaf_spot",
+  "bean_rust",
+  "healthy"
+ ],
+ "arch": "efficientnet_b0",
+ "data": "Beans leaf photos (Makerere AI Lab), MIT",
+ "input": {
+  "resize": 256,
+  "crop": 224,
+  "mean": [
+   0.485,
+   0.456,
+   0.406
+  ],
+  "std": [
+   0.229,
+   0.224,
+   0.225
+  ]
+ }
+}

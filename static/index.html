@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Is the bean leaf healthy?</title>
+<meta name="theme-color" content="#efe5cd">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header><h1 data-t="head"></h1><nav><button data-lang="en">EN</button><button data-lang="ru">RU</button><button data-lang="uz">UZ</button></nav></header>
+  <section class="sheet" id="sheet">
+    <div class="leaf"><img id="photo" alt=""></div>
+    <div class="label" aria-live="polite">
+      <p class="latin" data-t="plant"></p>
+      <p id="name"></p>
+      <p id="sign"></p>
+      <ol id="all"></ol>
+    </div>
+    <p class="stamp" id="stamp"></p>
+  </section>
+  <div id="try"></div>
+  <label class="go"><input type="file" id="file" accept="image/*"><span data-t="choose"></span></label>
+  <footer><p data-t="line"></p><button id="more" data-t="more"></button></footer>
+</main>
+<dialog id="details"><div>
+  <button class="x" data-close data-aria="close">×</button>
+  <h2 data-t="more"></h2><div id="notes"></div>
+  <p class="by">Jamshid Erkinov · <a href="https://jamshidbek-ml.work/">jamshidbek-ml.work</a></p>
+</div></dialog>
+<script src="text.js"></script><script src="i18n.js"></script><script src="photo.js"></script><script src="app.js"></script>
+</body>
+</html>

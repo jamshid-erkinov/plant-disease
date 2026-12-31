@@ -1,0 +1,38 @@
+[
+ {
+  "file": "examples/4.jpg",
+  "true": "angular_leaf_spot",
+  "predicted": "angular_leaf_spot",
+  "score": 0.9545968770980835
+ },
+ {
+  "file": "examples/22.jpg",
+  "true": "bean_rust",
+  "predicted": "bean_rust",
+  "score": 0.9836921691894531
+ },
+ {
+  "file": "examples/2.jpg",
+  "true": "healthy",
+  "predicted": "healthy",
+  "score": 0.6904600858688354
+ },
+ {
+  "file": "examples/8.jpg",
+  "true": "angular_leaf_spot",
+  "predicted": "angular_leaf_spot",
+  "score": 0.925116240978241
+ },
+ {
+  "file": "examples/14.jpg",
+  "true": "bean_rust",
+  "predicted": "bean_rust",
+  "score": 0.9918640851974487
+ },
+ {
+  "file": "examples/19.jpg",
+  "true": "angular_leaf_spot",
+  "predicted": "angular_leaf_spot",
+  "score": 0.6308209300041199
+ }
+]
